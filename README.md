@@ -12,7 +12,7 @@ India's Census classifies ~600,000 human settlements as either a **Town** (Urban
 
 ---
 
-## Resume-Worthy Highlights
+## Highlights
 
 - Built a nationwide settlement-level geospatial dataset from the **SHRUG** database, integrating demographic, infrastructure, economic and **remotely sensed** (VIIRS nightlights) features across ~600,000 Indian settlements.
 - Developed an automated **feature engineering and selection** pipeline using correlation pruning (|r| > 0.85) and **ANOVA F-value ranking** to identify the most informative urbanization indicators from 170+ raw variables.
